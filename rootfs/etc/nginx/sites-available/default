@@ -11,6 +11,10 @@ server {
     gzip on;
     gzip_types text/css application/javascript application/json text/csv;
 
+    location = /db {
+        rewrite ^ /index.html last;
+    }
+
     # Local copy of the CSVs, kept up to date by the update-db service
     location /data/ {
         alias /run/plane-alert-db/;
