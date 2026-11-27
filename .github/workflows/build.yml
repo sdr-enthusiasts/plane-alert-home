@@ -26,5 +26,5 @@ jobs:
           context: .
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: ghcr.io/thefilipcom4607/plane-alert-home:latest
+          tags: ghcr.io/sdr-enthusiasts/plane-alert-home:latest
           build-args: COMMIT=${{ github.sha }}
